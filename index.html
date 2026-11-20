@@ -26,7 +26,9 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="fonts/lilita-one-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/trailer-640.webp" imagesrcset="img/trailer-640.webp 640w, img/trailer-960.webp 960w" imagesizes="(min-width: 720px) 640px, 100vw" fetchpriority="high">
+<link rel="preload" href="fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="img/look-six-600.avif" type="image/avif" media="(max-width: 899px)" fetchpriority="high">
+<link rel="preload" as="image" href="img/look-six-1600.avif" type="image/avif" media="(min-width: 900px)" fetchpriority="high">
 <link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
@@ -66,10 +68,10 @@
 }
 </script>
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to the content</a>
 
-<header class="top top--page hd" aria-label="Site">
+<header class="hd" aria-label="Site">
   <div class="wrap hd-in">
     <a class="brand" href="./"><img src="img/icon-96.webp" width="40" height="40" alt="">Tonk! Cricket</a>
     <nav class="hd-links" aria-label="Main"><a href="game.html">How to play</a><a href="faq.html">Help</a><a href="press.html">Press kit</a></nav>
@@ -79,74 +81,96 @@
 
 <main id="main">
 
-<section class="intro" aria-labelledby="game-name">
-  <div class="wrap intro-in">
-    <div class="intro-copy">
+<section class="hero" aria-labelledby="game-name">
+  <picture class="hero-bg">
+    <source media="(min-width: 900px)" type="image/avif" srcset="img/look-six-1600.avif">
+    <source media="(min-width: 900px)" type="image/webp" srcset="img/look-six-1600.webp">
+    <source type="image/avif" srcset="img/look-six-600.avif">
+    <img src="img/look-six-600.webp" width="600" height="790" alt="" fetchpriority="high" decoding="async">
+  </picture>
+  <div class="wrap hero-in">
+    <div class="hero-copy">
       <h1 id="game-name"><svg class="logo" viewBox="0 0 680 318" role="img" aria-label="Tonk! Cricket" focusable="false"><defs><g id="tcl-word"><path d="M0 0H124V38H83V150H41V38H0Z" transform="translate(-302.5 -76) rotate(-3 62 75)"></path><path d="M64 0C110 0 128 30 128 75C128 120 110 150 64 150C18 150 0 120 0 75C0 30 18 0 64 0ZM64 38C51 38 43 51 43 75C43 99 51 112 64 112C77 112 85 99 85 75C85 51 77 38 64 38Z" transform="translate(-165.5 -70) rotate(2 64 75)"></path><path d="M0 0H44L82 70V0H124V150H80L42 80V150H0Z" transform="translate(-23.5 -78) rotate(-2 62 75)"></path><path d="M0 0H42V56L77 0H126L79 72L129 150H78L42 94V150H0Z" transform="translate(113.5 -72) rotate(3 64.5 75)"></path><path d="M1 0H47L40 101H8ZM24 111C36 111 44 119 44 131C44 143 36 151 24 151C12 151 4 143 4 131C4 119 12 111 24 111Z" transform="translate(254.5 -81) rotate(9 24 75)"></path></g><clipPath id="tcl-clip"><path d="M0 0H124V38H83V150H41V38H0Z" transform="translate(-302.5 -76) rotate(-3 62 75)"></path><path d="M64 0C110 0 128 30 128 75C128 120 110 150 64 150C18 150 0 120 0 75C0 30 18 0 64 0ZM64 38C51 38 43 51 43 75C43 99 51 112 64 112C77 112 85 99 85 75C85 51 77 38 64 38Z" transform="translate(-165.5 -70) rotate(2 64 75)"></path><path d="M0 0H44L82 70V0H124V150H80L42 80V150H0Z" transform="translate(-23.5 -78) rotate(-2 62 75)"></path><path d="M0 0H42V56L77 0H126L79 72L129 150H78L42 94V150H0Z" transform="translate(113.5 -72) rotate(3 64.5 75)"></path><path d="M1 0H47L40 101H8ZM24 111C36 111 44 119 44 131C44 143 36 151 24 151C12 151 4 143 4 131C4 119 12 111 24 111Z" transform="translate(254.5 -81) rotate(9 24 75)"></path></clipPath><linearGradient id="tcl-face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2FFA8"></stop><stop offset=".38" stop-color="#D4F74A"></stop><stop offset=".72" stop-color="#BDE82E"></stop><stop offset="1" stop-color="#95C81C"></stop></linearGradient><linearGradient id="tcl-gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".75"></stop><stop offset=".7" stop-color="#FFFFFF" stop-opacity=".12"></stop><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"></stop></linearGradient><linearGradient id="tcl-rib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E4424F"></stop><stop offset=".5" stop-color="#C4232F"></stop><stop offset="1" stop-color="#951622"></stop></linearGradient><filter id="tcl-soft" x="-10%" y="-20%" width="120%" height="150%"><feGaussianBlur stdDeviation="7"></feGaussianBlur></filter></defs><g transform="translate(340 118) rotate(-5) skewX(-7)"><g filter="url(#tcl-soft)" opacity=".42"><use xlink:href="#tcl-word" y="24" fill="#07101F" stroke="#07101F" stroke-width="30" stroke-linejoin="round"></use></g><use xlink:href="#tcl-word" y="13" fill="#0E1210" stroke="#0E1210" stroke-width="27" stroke-linejoin="round"></use><use xlink:href="#tcl-word" y="6" fill="#0E1210" stroke="#0E1210" stroke-width="27" stroke-linejoin="round"></use><use xlink:href="#tcl-word" fill="#0E1210" stroke="#0E1210" stroke-width="27" stroke-linejoin="round"></use><use xlink:href="#tcl-word" y="9" fill="#5E8A10" stroke="#5E8A10" stroke-width="10" stroke-linejoin="round"></use><use xlink:href="#tcl-word" fill="#0E1210" stroke="#0E1210" stroke-width="14" stroke-linejoin="round"></use><use xlink:href="#tcl-word" fill="url(#tcl-face)" stroke="url(#tcl-face)" stroke-width="9" stroke-linejoin="round"></use><g clip-path="url(#tcl-clip)"><rect x="-320" y="-86" width="640" height="78" fill="url(#tcl-gloss)"></rect></g></g><g transform="translate(340 262) rotate(-3) skewX(-10)"><path d="M-236 -18H-176V36H-236L-218 9Z" fill="#6E0E17" stroke="#0E1210" stroke-width="6" stroke-linejoin="round" transform="translate(0 10)"></path><path d="M236 -18H176V36H236L218 9Z" fill="#6E0E17" stroke="#0E1210" stroke-width="6" stroke-linejoin="round" transform="translate(0 10)"></path><rect x="-200" y="-32" width="400" height="66" rx="6" fill="#0E1210" transform="translate(0 9)"></rect><rect x="-200" y="-32" width="400" height="66" rx="6" fill="url(#tcl-rib)" stroke="#0E1210" stroke-width="6" stroke-linejoin="round"></rect><rect x="-192" y="-26" width="384" height="10" rx="4" fill="#FFFFFF" opacity=".16"></rect><path d="M-184 -21H184M-184 23H184" stroke="#F4ECD8" stroke-opacity=".6" stroke-width="2.4" stroke-dasharray="8 7" stroke-linecap="round"></path><text x="0" y="20" text-anchor="middle" class="logo-cricket logo-cricket--sh" textLength="292" lengthAdjust="spacingAndGlyphs">CRICKET</text><text x="0" y="16" text-anchor="middle" class="logo-cricket" textLength="292" lengthAdjust="spacingAndGlyphs">CRICKET</text></g></svg></h1>
       <p class="tagline">Time it. Tonk it.</p>
       <p class="pitch">A cricket game for Android phones. Bat, bowl, and play a career from school cricket to a Test&nbsp;cap.</p>
       <div class="get">
         <a class="cta" href="https://play.google.com/store/apps/details?id=com.tonkcricket.game&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dprereg%26utm_content%3Dhero">Pre-register on Google Play</a>
-        <p class="out">Out 3 December</p>
+        <p class="when"><span>Out</span> <span>3 December</span></p>
       </div>
-      <p class="get-note">Pre-register and you get the DAY ONE stumps (<a href="prereg-reward.html">reward terms</a>). The iPhone version comes later.</p>
-      <p class="cred"><span>About 10 MB</span><span>Plays offline</span><span>No subscriptions</span><span>Made by one person</span></p>
+      <p class="get-note">Pre-register for the free DAY ONE stumps (<a href="prereg-reward.html">reward terms</a>). The iPhone version comes later.</p>
     </div>
-    <div class="intro-media">
+    <div class="hero-media">
       <a class="trailer" href="https://www.youtube.com/watch?v=je57xUyOyPU" data-yt="je57xUyOyPU" aria-label="Play the trailer (52 seconds)">
-        <img src="img/trailer-640.webp" srcset="img/trailer-640.webp 640w, img/trailer-960.webp 960w" sizes="(min-width: 960px) 600px, 92vw" width="640" height="360" fetchpriority="high"
+        <img src="img/trailer-640.webp" srcset="img/trailer-640.webp 640w, img/trailer-960.webp 960w" sizes="(min-width: 1180px) 560px, (min-width: 900px) 46vw, 92vw" width="640" height="360" decoding="async"
              alt="A batter in a sunhat plays the ball off his pads at dusk, with a village ground behind him.">
-        <span class="play" aria-hidden="true"></span>
-        <span class="trailer-len">Trailer, 52 s</span>
+        <span class="play-btn" aria-hidden="true"></span>
+        <span class="trailer-len">Trailer &middot; 0:52</span>
       </a>
       <p class="intro-cap">Everything in the trailer is the game, cut to music we wrote.</p>
     </div>
   </div>
-  <div class="stripes" aria-hidden="true"></div>
+  <ul class="scorebug wrap" aria-label="The game in four facts">
+    <li>About <b>10&nbsp;MB</b></li>
+    <li>Plays <b>offline</b></li>
+    <li><b>No</b> subscriptions</li>
+    <li>Made by <b>one person</b></li>
+  </ul>
 </section>
+<div class="stripes" aria-hidden="true"></div>
 
-<section class="sec sec--cream what" aria-labelledby="what-h">
+<section class="sec sec--paper what" aria-labelledby="what-h">
   <div class="wrap">
     <h2 id="what-h">What you do in it</h2>
-    <ul class="cards">
-      <li class="card">
-        <a href="game.html#bat">
-          <img src="img/stick-480.webp" srcset="img/stick-480.webp 480w, img/stick-720.webp 720w" sizes="(min-width: 960px) 260px, (min-width: 640px) 30vw, 44vw" width="480" height="690" loading="lazy" decoding="async"
-               alt="Batting with the AIM controls. The stick at the bottom left is aimed at cover, with the CHEEKY, DEFEND, LOFT and PLAY buttons beside it.">
-          <h3>Bat</h3>
-        </a>
-        <p>Tap, swipe or aim: pick the controls that suit your thumbs. A marker shows where each ball will pitch.</p>
-        <p class="card-more"><a href="game.html#bat">How batting works</a></p>
+    <ul class="plays">
+      <li class="play play--lime">
+        <div class="screen">
+          <img src="img/look-bat-320.webp" srcset="img/look-bat-320.webp 320w, img/look-bat-560.webp 560w" sizes="(min-width: 1180px) 250px, (min-width: 900px) 21vw, (min-width: 640px) 40vw, 44vw"
+               width="320" height="516" loading="lazy" decoding="async" alt="Batting with the AIM controls: the stick at the bottom left aimed at cover, with the CHEEKY, DEFEND, LOFT and PLAY buttons beside it.">
+        </div>
+        <h3 class="plate plate--lime"><a href="game.html#bat">Bat</a></h3>
+        <p>Tap, swipe or aim. A marker shows where each ball will pitch.</p>
       </li>
-      <li class="card card--low">
-        <a href="game.html#bowl">
-          <img src="img/swipebowl-360.webp" srcset="img/swipebowl-360.webp 360w, img/swipebowl-540.webp 540w" sizes="(min-width: 960px) 260px, (min-width: 640px) 30vw, 44vw" width="360" height="800" loading="lazy" decoding="async"
-               alt="Bowling in the game: a dotted line runs up the pitch to the aiming ring, above the buttons for each delivery (outswing, inswing, yorker, bouncer and more) and the red BOWL button.">
-          <h3>Bowl</h3>
-        </a>
-        <p>21 deliveries across pace and spin. Set the field yourself, down to the last man.</p>
-        <p class="card-more"><a href="game.html#bowl">How bowling works</a></p>
+      <li class="play play--red">
+        <div class="screen">
+          <img src="img/look-bowl-320.webp" srcset="img/look-bowl-320.webp 320w, img/look-bowl-560.webp 560w" sizes="(min-width: 1180px) 250px, (min-width: 900px) 21vw, (min-width: 640px) 40vw, 44vw"
+               width="320" height="516" loading="lazy" decoding="async" alt="Bowling: a dotted line up the pitch to the aiming ring, over the buttons for each delivery (seam up, outswing, yorker, bouncer and more) and the red BOWL button.">
+        </div>
+        <h3 class="plate plate--red"><a href="game.html#bowl">Bowl</a></h3>
+        <p>21 deliveries across pace and spin. Set the field down to the last man.</p>
       </li>
-      <li class="card card--fit">
-        <a href="game.html#career">
-          <img src="img/cap-480.webp" srcset="img/cap-480.webp 480w, img/cap-720.webp 720w" sizes="(min-width: 960px) 260px, (min-width: 640px) 30vw, 44vw" width="480" height="502" loading="lazy" decoding="async"
-               alt="The Test cap screen: TEST CAP #412. If you play, the cap is presented on the morning of the match. It will be slightly too big.">
-          <h3>Pro Career</h3>
-        </a>
-        <p>Start at school at 15 and work your way up to a Test cap. It will be slightly too big.</p>
-        <p class="card-more"><a href="game.html#career">How the career works</a></p>
+      <li class="play play--cyan">
+        <div class="screen">
+          <img src="img/look-pro-320.webp" srcset="img/look-pro-320.webp 320w, img/look-pro-560.webp 560w" sizes="(min-width: 1180px) 250px, (min-width: 900px) 21vw, (min-width: 640px) 40vw, 44vw"
+               width="320" height="516" loading="lazy" decoding="async" alt="The Pro Career hub: Old Banyan XI against Racecourse Gymkhana in the Chai Break League, each with its crest, with the coach&rsquo;s goal, three match tickets and the PLAY button.">
+        </div>
+        <h3 class="plate plate--cyan"><a href="game.html#career">Pro Career</a></h3>
+        <p>Start at school at 15 and work up to a Test cap. It will be slightly too big.</p>
       </li>
-      <li class="card">
-        <a href="game.html#manager">
-          <img src="img/field-480.webp" srcset="img/field-480.webp 480w, img/field-720.webp 720w" sizes="(min-width: 960px) 260px, (min-width: 640px) 30vw, 44vw" width="480" height="690" loading="lazy" decoding="async"
-               alt="The Manager Career's field editor: a round field from above with each fielder as a dot.">
-          <h3>Manager Career</h3>
-        </a>
-        <p>Pick the XI, set the field for each bowler, sign players and bid at the franchise auction.</p>
-        <p class="card-more"><a href="game.html#manager">How managing works</a></p>
+      <li class="play play--gold">
+        <div class="screen">
+          <img src="img/look-auction-320.webp" srcset="img/look-auction-320.webp 320w, img/look-auction-560.webp 560w" sizes="(min-width: 1180px) 250px, (min-width: 900px) 21vw, (min-width: 640px) 40vw, 44vw"
+               width="320" height="516" loading="lazy" decoding="async" alt="Auction Night in the Manager Career: SOLD to the Joburg Super Kids for T$1M, with the eight franchise paddles and what each has left to spend.">
+        </div>
+        <h3 class="plate plate--gold"><a href="game.html#manager">Manager Career</a></h3>
+        <p>Pick the XI, set the field for each bowler, and bid at the franchise auction.</p>
       </li>
     </ul>
-    <p class="what-more">T10, T20, one-day matches and five-day Tests, with DRS, weather and a pitch that wears. Also World Cups, Gully, the nets, a daily challenge and Pass &amp; Play for up to eight people on one phone. <a href="game.html#formats">Formats and modes</a></p>
+    <p class="modes-line"><span class="modes-h">Also in it</span> <span class="chip">T10</span> <span class="chip">T20</span> <span class="chip">One-day</span> <span class="chip">Tests</span> <span class="chip">World Cups</span> <span class="chip">Gully</span> <span class="chip">The nets</span> <span class="chip">A daily challenge</span> <span class="chip">Pass &amp; Play</span>
+      <a class="chip-go" href="game.html#formats">Formats and modes</a></p>
+  </div>
+</section>
+
+<section class="sec crests" aria-labelledby="crests-h">
+  <div class="wrap crests-in">
+    <div class="crests-copy">
+      <h2 id="crests-h">Every side has a crest</h2>
+      <p>Clubs, provinces, franchises and national sides from 16 countries, each crest in its country&rsquo;s own club style: a county shield, a gymkhana seal, an old boys&rsquo; badge.</p>
+    </div>
+    <picture class="crests-art">
+      <source media="(min-width: 900px)" srcset="img/look-crests-wide.webp" width="1246" height="340">
+      <img src="img/look-crests-grid.webp" width="600" height="651" loading="lazy" decoding="async"
+           alt="Sixteen crests from the game: shields, round seals and octagons, each with one picture on it, such as a teacup, a crown, a windmill, an umbrella or a mountain, and Namibia&rsquo;s national seal among them.">
+    </picture>
   </div>
 </section>
 
@@ -155,28 +179,28 @@
     <div class="seen-copy">
       <h2 id="seen-h">Watch someone else play it</h2>
       <p class="lead">CricGamer, a YouTube channel about cricket games, played Tonk! Cricket before it comes out and showed what&rsquo;s in it.</p>
-      <p class="seen-credit">Video by <a href="https://www.youtube.com/@Cric_Gamer1" rel="noopener">CricGamer</a>. <a href="https://www.youtube.com/watch?v=GCa7DLRzTio" rel="noopener">Watch it on YouTube</a></p>
+      <p class="seen-credit">Video by <a href="https://www.youtube.com/@Cric_Gamer1" rel="noopener">CricGamer</a> <a href="https://www.youtube.com/watch?v=GCa7DLRzTio" rel="noopener">Watch it on YouTube</a></p>
       <p class="small">Nothing loads from YouTube until you press play.</p>
     </div>
     <div class="seen-media">
       <a class="trailer seen-video" href="https://www.youtube.com/watch?v=GCa7DLRzTio" data-ytc="GCa7DLRzTio" aria-label="Play CricGamer's video about Tonk! Cricket. It plays from YouTube.">
         <img src="img/seen-640.webp" srcset="img/seen-640.webp 640w, img/seen-960.webp 960w" sizes="(min-width: 900px) 620px, 92vw" width="640" height="360" loading="lazy" decoding="async"
              alt="The Tonk! Cricket key art: a batter in a pink shirt hits the ball high into a floodlit stadium.">
-        <span class="play" aria-hidden="true"></span>
+        <span class="play-btn" aria-hidden="true"></span>
         <span class="trailer-len">CricGamer on YouTube</span>
       </a>
     </div>
   </div>
 </section>
 
-<section class="sec sec--cream ask" aria-labelledby="ask-h">
+<section class="sec sec--paper ask" aria-labelledby="ask-h">
   <div class="wrap">
     <h2 id="ask-h">Before you ask</h2>
     <dl class="qas">
-      <div class="qa"><dt>Is it free?</dt><dd>Free to start. Career matches use match tickets, and one comes back every hour. The Full Game is one purchase that removes adverts and tickets. No subscriptions, and coins are never sold. <a href="faq.html#cost">More</a></dd></div>
-      <div class="qa"><dt>Does it need the internet?</dt><dd>No. Matches, careers, the nets and the daily challenge all play offline. <a href="faq.html#offline">More</a></dd></div>
-      <div class="qa"><dt>Will it run on my phone?</dt><dd>It needs Android 7.0 or newer, it is about 10 MB, and it is built to run on budget phones. <a href="faq.html#size">More</a></dd></div>
-      <div class="qa"><dt>Is there an iPhone version?</dt><dd>Not yet. Android comes first, and the iPhone version comes later. <a href="faq.html#iphone">More</a></dd></div>
+      <div class="qa"><dt>Is it free?</dt><dd>Free to start. Career matches use match tickets, and one comes back every hour. The Full Game is one purchase that removes adverts and tickets. No subscriptions, and coins are never sold. <a href="faq.html#cost">More<span class="vh"> about this</span></a></dd></div>
+      <div class="qa"><dt>Does it need the internet?</dt><dd>No. Matches, careers, the nets and the daily challenge all play offline. <a href="faq.html#offline">More<span class="vh"> about this</span></a></dd></div>
+      <div class="qa"><dt>Will it run on my phone?</dt><dd>It needs Android 7.0 or newer, it is about 10 MB, and it is built to run on budget phones. <a href="faq.html#size">More<span class="vh"> about this</span></a></dd></div>
+      <div class="qa"><dt>Is there an iPhone version?</dt><dd>Not yet. Android comes first, and the iPhone version comes later. <a href="faq.html#iphone">More<span class="vh"> about this</span></a></dd></div>
     </dl>
     <p class="ask-more"><a class="btn-line" href="faq.html">Every answer, and how to get help</a></p>
   </div>
@@ -187,8 +211,9 @@
     <img class="dayone" src="img/dayone-328.webp" width="328" height="473" loading="lazy" decoding="async"
          alt="The DAY ONE stumps in the game's stump shop. Cream stumps with lime and navy bands, marked EXCLUSIVE and YOURS: PRE-REGISTERED.">
     <div>
+      <p class="kicker">Only before 3 December</p>
       <h2 id="prereg-h">Pre-register for the DAY ONE stumps</h2>
-      <p>Only players who pre-register on Google Play get them. They&rsquo;re free and they only change how your stumps look. Open the game after it comes out on 3 December and they&rsquo;ll be in your stump shop.</p>
+      <p>Only players who pre-register on Google Play get them. They&rsquo;re free and they only change how your stumps look. Open the game after it comes out and they&rsquo;ll be in your stump shop.</p>
       <p class="prereg-go"><a class="cta cta--ink" href="https://play.google.com/store/apps/details?id=com.tonkcricket.game&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dprereg%26utm_content%3Dband">Pre-register on Google Play</a> <a class="terms" href="prereg-reward.html">Reward terms</a></p>
       <p class="prereg-talk">Questions before then? Ask on the <a href="https://discord.gg/gzwzN5QbjR" rel="noopener">Discord</a>, where the developer answers.</p>
     </div>
@@ -198,10 +223,11 @@
 </main>
 
 <footer class="foot">
+  <div class="stripes" aria-hidden="true"></div>
   <div class="wrap ft">
     <div class="ft-brand">
       <p class="maker"><img src="img/icon-96.webp" width="48" height="48" alt="">Tonk! Cricket</p>
-      <p>A cricket game for Android phones, made by one person (Muppet Dev). Out on Google Play on 3&nbsp;December 2026.</p>
+      <p>A cricket game for Android phones, made by one person in Namibia (Muppet Dev). Out on Google Play on 3&nbsp;December 2026.</p>
       <div class="share" hidden>
         <button type="button">Send it to a friend</button>
         <output aria-live="polite"></output>
@@ -293,6 +319,19 @@
     });
   }
 })();
+</script>
+<script>
+// Motion that helps: the four screens and the crests settle in as they arrive. Nothing moves for a visitor who asked
+// for less motion, and without JavaScript everything is simply there.
+(function () {
+  if (!('IntersectionObserver' in window) || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var els = document.querySelectorAll('.play, .crests-art, .qa');
+  document.documentElement.className += ' rise';
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.className += ' up'; io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  for (var i = 0; i < els.length; i++) io.observe(els[i]);
+}());
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "5673495f2e7742f28be498f2300f4749"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
