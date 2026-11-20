@@ -493,3 +493,21 @@ figcaption { font-family: var(--f-cond); font-weight: 700; font-size: 1rem; lett
   .doc .faq-get .cta { color: var(--ink); }
   .desc { background: var(--navy); color: var(--cream); border-color: var(--navy-hi); }
 }
+
+/* 20 Nov: AS SEEN ON YOUTUBE, CricGamer's video. Our own poster until the tap; then YouTube's privacy-enhanced player */
+.seen-in { display: grid; gap: 24px; align-items: center; }
+.seen-copy .lead { max-width: 30em; }
+.seen-credit { font-family: var(--f-cond); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: 1.1rem; }
+.seen-credit a { display: inline-flex; align-items: center; min-height: 44px; text-decoration-color: var(--lime-deep); }
+.seen-credit a + a { margin-left: .6em; }
+.seen-copy .small { margin: 0; }
+.seen-media { width: 100%; max-width: 620px; }
+.seen-video { border-color: var(--ink); box-shadow: 8px 8px 0 var(--ink); }
+.seen-video .trailer-len { left: 86px; }
+.seen-video.trailer--on { background: #000; }
+@media (min-width: 900px) { .seen-in { grid-template-columns: minmax(0, 1fr) minmax(0, 620px); gap: 64px; } }
+@media (max-width: 719px) { .seen-video { box-shadow: 6px 6px 0 var(--ink); } }
+@media (prefers-color-scheme: dark) {
+  .seen-video { border-color: var(--navy-hi); box-shadow: 8px 8px 0 #000; }
+  .seen-credit a { color: var(--lime); text-decoration-color: var(--lime); }
+}
