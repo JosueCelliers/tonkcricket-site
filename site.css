@@ -511,3 +511,148 @@ figcaption { font-family: var(--f-cond); font-weight: 700; font-size: 1rem; lett
   .seen-video { border-color: var(--navy-hi); box-shadow: 8px 8px 0 #000; }
   .seen-credit a { color: var(--lime); text-decoration-color: var(--lime); }
 }
+
+/* ================================================================ SITE-GOOD (20 Nov): a short home page, How to play,
+   Help, the same header on every page (its links stay on a phone), one footer */
+
+/* ---------------------------------------------------------------- the header: name, three links, one button */
+.hd { position: static !important; background: var(--navy-deep) !important; }
+.hd-in { display: flex; flex-wrap: wrap; align-items: center; gap: 0 26px; padding-block: 6px; }
+.hd .brand { margin-right: auto; }
+.hd-links { display: flex; gap: 24px; }
+.hd-links a, .hd-cta { font-family: var(--f-cond); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: 1.05rem; white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center; text-decoration: none; color: var(--cream); }
+.hd-links a:hover { text-decoration: underline; }
+.hd-links a[aria-current="page"] { color: var(--lime); box-shadow: inset 0 -3px 0 var(--lime); }
+.hd-cta { background: var(--lime); color: var(--ink); padding: 0 .8em; border-radius: 6px; min-height: 40px; }
+.hd-cta:hover { background: #D9F86A; }
+@media (max-width: 719px) {
+  /* a phone: the name and the button on the first line, the three links under them, all visible */
+  .hd-in { padding-block: 4px 0; }
+  .hd-links { order: 3; width: 100%; gap: 0; justify-content: space-between; border-top: 1px solid var(--navy-hi); margin-top: 4px; }
+  .hd-links a { font-size: 1rem; padding-inline: 2px; }
+  .hd .brand { font-size: 1.2rem; }
+}
+@media (min-width: 720px) { .hd-in { padding-block: 12px; } }
+
+/* ---------------------------------------------------------------- the home page's first screen */
+.intro { background: var(--navy-deep); color: var(--cream); }
+.intro-in { display: grid; gap: 22px; padding-block: 14px 30px; }
+.intro h1 { margin: 0 0 .3rem -4px; width: min(54vw, 236px); }
+.intro h1 svg { display: block; width: 100%; height: auto; overflow: visible; }
+.intro .pitch { max-width: 20em; }
+.intro-cap { margin: .6rem 0 0; font: 700 .98rem/1.3 var(--f-cond); letter-spacing: .03em; color: var(--cream-dim); }
+@media (min-width: 900px) {
+  .intro-in { grid-template-columns: minmax(0, 1fr) minmax(0, 600px); gap: 56px; align-items: center; padding-block: 40px 72px; }
+  .intro h1 { width: min(100%, 470px); margin: 0 0 1rem -14px; }
+}
+@media (max-width: 719px) {
+  .intro .tagline { font-size: .92rem; margin-bottom: .3rem; }
+  .intro .pitch { margin-bottom: .9rem; }
+  .intro .get-note { font-size: .98rem; }
+}
+
+/* ---------------------------------------------------------------- what you do in it: four cards, each a real screen */
+.what h2, .ask h2 { margin-bottom: .6em; }
+.cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 14px; }
+@media (min-width: 960px) { .cards { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; } }
+.card a:first-child { display: block; text-decoration: none; color: inherit; }
+.card img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 0; border-radius: 12px; border: 3px solid var(--ink); background: var(--navy); box-shadow: 5px 5px 0 var(--ink); }
+.card--fit img { object-fit: contain; object-position: 50% 50%; background: #0F1D3D; }
+.card h3 { font-family: var(--f-display); font-weight: 400; text-transform: none; letter-spacing: 0; font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem); line-height: 1.05; margin: .7rem 0 .25rem; }
+.card p { font-size: 1rem; line-height: 1.4; margin: 0 0 .3rem; }
+.card-more a { display: inline-flex; align-items: center; min-height: 44px; font: 700 1rem/1.1 var(--f-cond); text-transform: uppercase; letter-spacing: .04em; text-decoration-color: var(--lime-deep); text-decoration-thickness: 3px; }
+.what-more { margin: 2rem 0 0; padding-top: 1.2rem; border-top: 3px solid var(--ink); max-width: 46rem; }
+.what-more a { font: 700 1.05rem/1.1 var(--f-cond); text-transform: uppercase; letter-spacing: .04em; white-space: nowrap; text-decoration-color: var(--lime-deep); text-decoration-thickness: 3px; }
+@media (max-width: 719px) { .what.sec, .ask.sec, .seen.sec { padding-block: 44px; } }
+
+/* the video on navy */
+.seen.sec--navy .seen-video { border-color: var(--navy-hi); box-shadow: 8px 8px 0 #000; }
+.seen.sec--navy .seen-credit a { color: var(--lime); text-decoration-color: var(--lime); }
+.seen.sec--navy .small { color: var(--cream-dim); }
+
+/* ---------------------------------------------------------------- before you ask: four short answers */
+.qas { margin: 0; display: grid; gap: 0 48px; border-top: 3px solid var(--ink); }
+@media (min-width: 820px) { .qas { grid-template-columns: 1fr 1fr; } }
+.qa { padding: .9em 0; border-bottom: 1px solid #D8CDB3; }
+.qa dt { font-family: var(--f-cond); font-weight: 700; text-transform: uppercase; letter-spacing: .03em; font-size: 1.2rem; color: var(--red); }
+.qa dd { margin: .2em 0 0; line-height: 1.45; }
+.qa dd a { font-weight: 500; white-space: nowrap; }
+.ask-more { margin: 1.6rem 0 0; }
+.btn-line { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.1em; border: 3px solid var(--ink); border-radius: 6px; text-decoration: none; font: 700 1.1rem/1.1 var(--f-cond); text-transform: uppercase; letter-spacing: .04em; }
+.btn-line:hover { background: var(--ink); color: var(--paper); }
+.prereg-talk { margin: 1.2rem 0 0; font-size: 1rem; }
+
+/* ---------------------------------------------------------------- an inner page's top: the title and the contents */
+.pg-head { background: var(--navy-deep); color: var(--cream); }
+.pg-head .wrap { padding-block: 26px 30px; }
+.pg-head h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(2.4rem, 1.6rem + 4vw, 4rem); line-height: 1; margin: 0 0 .3em; }
+.pg-head .lead { color: var(--cream); max-width: 34em; }
+.toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 1rem; }
+.toc a { display: inline-flex; align-items: center; min-height: 40px; padding: 0 .85em; border-radius: 999px; border: 2px solid var(--navy-hi); color: var(--cream); text-decoration: none; font: 700 .98rem/1 var(--f-cond); text-transform: uppercase; letter-spacing: .04em; background: var(--navy); }
+.toc a:hover { border-color: var(--lime); }
+.toc--doc a { background: var(--paper); color: var(--ink); border-color: var(--ink); }
+.toc--doc a:hover { background: var(--ink); color: var(--paper); }
+#bat, #bowl, #career, #manager, #formats, #coins { scroll-margin-top: 8px; }
+.next { border-top: 3px solid var(--ink); }
+.next.sec { padding-block: 40px; }
+.next-in { display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: center; justify-content: space-between; }
+.next-in p { margin: 0; }
+
+/* ---------------------------------------------------------------- Help: grouped questions that open in place */
+.help .lead { color: var(--ink-soft); }
+.stuck { background: var(--navy); color: var(--cream); border-left: 8px solid var(--lime); border-radius: 6px; padding: 18px 20px 14px; margin: 1.4rem 0 1.6rem; }
+.stuck h2 { font-size: 1.6rem; margin: 0 0 .35em; color: var(--cream); }
+.stuck-list { list-style: none; padding: 0 !important; margin: 0; }
+.stuck-list li { margin: 0 0 .5rem; line-height: 1.45; }
+.stuck-list strong { font-family: var(--f-cond); text-transform: uppercase; letter-spacing: .03em; color: var(--lime); }
+.stuck a { color: var(--cream) !important; }
+.qgroup { margin-top: 2.2rem; }
+.qgroup > h2 { margin: 0 0 .4em; scroll-margin-top: 12px; }
+.q { border-bottom: 1px solid #D8CDB3; }
+.qgroup > h2 + .q { border-top: 3px solid var(--ink); }
+.q summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: .45em 0;
+  font-family: var(--f-cond); font-weight: 700; font-size: 1.22rem; line-height: 1.2; letter-spacing: .01em; }
+.q summary::-webkit-details-marker { display: none; }
+.q summary::after { content: "+"; flex: none; width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--ink); display: grid; place-items: center; font: 400 1.3rem/1 var(--f-display); }
+.q[open] summary::after { content: "\2212"; background: var(--lime); }
+.q summary:hover { text-decoration: underline; }
+.q .a { padding: 0 0 .9rem; }
+.q .a p:last-child { margin-bottom: 0; }
+.q { scroll-margin-top: 12px; }
+.cost-h { margin: 1.8rem 0 .5rem; scroll-margin-top: 12px; }
+
+/* ---------------------------------------------------------------- the footer */
+.ft { display: grid; gap: 28px; grid-template-columns: 1fr 1fr; }
+.ft p { margin: 0 0 .5rem; }
+.ft-brand { grid-column: 1 / -1; }
+.ft-brand .maker { font-family: var(--f-display); font-size: 1.4rem; margin-bottom: .6rem; }
+.ft .foot-links { flex-direction: column; gap: 0; }
+@media (min-width: 900px) { .ft { grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 40px; } .ft-brand { grid-column: auto; } }
+
+/* ---------------------------------------------------------------- dark */
+@media (prefers-color-scheme: dark) {
+  .card img, .qas, .what-more, .qgroup > h2 + .q, .next { border-color: var(--navy-hi); }
+  .card img { box-shadow: 5px 5px 0 #000; }
+  .qa, .q { border-bottom-color: var(--navy-hi); }
+  .qa dt { color: var(--lime); }
+  .btn-line, .q summary::after, .toc--doc a { border-color: var(--cream-dim); color: var(--cream); }
+  .toc--doc a { background: transparent; }
+  .q[open] summary::after { color: var(--ink); }
+  .help .lead { color: var(--cream-dim); }
+  .stuck { background: var(--navy-deep); }
+}
+.card--low img { object-position: 50% 62%; }
+
+/* How to play: the contents stay at the top of the screen while you read; on a phone they scroll sideways in one line */
+.toc--bar { display: block; position: sticky; top: 0; z-index: 5; background: var(--navy-deep); border-top: 1px solid var(--navy-hi); margin: 0; }
+.toc--bar .wrap { display: flex; gap: 8px; padding-block: 8px; overflow-x: auto; scrollbar-width: none; }
+.toc--bar .wrap::-webkit-scrollbar { display: none; }
+.toc--bar a { flex: none; min-height: 40px; }
+.toc--bar a.on { background: var(--lime); color: var(--ink); border-color: var(--lime); }
+#bat, #bowl, #career, #manager, #formats, #coins { scroll-margin-top: 64px; }
+.pg-head .wrap { padding-bottom: 18px; }
+@media (max-width: 719px) {
+  .toc--doc { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--gut)); padding-inline: var(--gut); padding-bottom: 4px; }
+  .toc--doc::-webkit-scrollbar { display: none; }
+  .toc--doc a { flex: none; }
+}
