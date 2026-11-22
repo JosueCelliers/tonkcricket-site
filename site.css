@@ -640,6 +640,51 @@ h2 { font-size: var(--t-h2); }
 @media (min-width: 900px) { .ft { grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 40px; } .ft-brand { grid-column: auto; } }
 .share button { border: 3px solid var(--ink); box-shadow: 0 3px 0 #000; }
 
+/* ---------------------------------------------------------------- SITE-UPDATE (22 Nov): the career's road and the big days (home) */
+.path-in { display: grid; gap: 40px; align-items: center; }
+.path .kicker { background: var(--lime); color: var(--ink); }
+.path h2 { color: var(--cream); }
+.path .lead { color: var(--cream); max-width: 30em; }
+.steps { list-style: none; margin: 0 0 1.8rem; padding: 0; display: flex; flex-wrap: wrap; gap: 10px 0; }
+/* the road: names joined by a short rule; the cap at the end on a lime plate */
+.steps li { display: inline-flex; align-items: center; min-height: 36px; font: 700 1.05rem/1 var(--f-cond); text-transform: uppercase; letter-spacing: .04em; color: var(--cream); }
+.steps li + li::before { content: ""; flex: none; width: 22px; height: 3px; margin: 0 8px; background: var(--cyan); border-radius: 2px; }
+.steps li:last-child { color: var(--ink); }
+.steps .cap { display: inline-flex; align-items: center; min-height: 36px; padding: 0 .7em; background: var(--lime); border-radius: 6px; box-shadow: 0 3px 0 var(--lime-deep); }
+.path-h3 { color: var(--lime); margin: 0 0 .4em; }
+.path-copy p { color: var(--cream); }
+.path-copy .path-note { color: var(--cream-dim); font-style: italic; margin-bottom: 0; }
+.path-shot { margin: 0 auto; width: 100%; max-width: 300px; --tone: var(--cyan); }
+.path-shot .screen img { aspect-ratio: 360 / 652; }
+.path-shot .screen { box-shadow: 8px 8px 0 var(--tone); }
+.path-shot figcaption { margin-top: 18px; font: 700 1.05rem/1.3 var(--f-cond); text-transform: uppercase; letter-spacing: .04em; color: var(--cream-dim); }
+@media (min-width: 900px) { .path-in { grid-template-columns: minmax(0, 1fr) 300px; gap: 72px; } .path-shot { margin: 0; } }
+
+.moments .lead { color: var(--muted); margin-bottom: clamp(28px, 4vw, 44px); }
+.moment-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 40px; }
+@media (min-width: 640px) { .moment-grid { grid-template-columns: 1fr 1fr; gap: 48px clamp(24px, 3.4vw, 44px); } }
+/* a phone: the four in one row that scrolls sideways (the page stays short), each card snapping into place */
+@media (max-width: 639px) {
+  .moment-grid { grid-auto-flow: column; grid-auto-columns: 84%; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+    margin-inline: calc(-1 * var(--gut)); padding: 0 var(--gut) 14px; scroll-padding-inline: var(--gut); scrollbar-width: thin; }
+  .moment { scroll-snap-align: start; }
+  .moment img { box-shadow: 5px 5px 0 var(--tone); }
+  .moment-grid:focus-visible { outline-offset: -3px; }
+  .path-shot { max-width: 250px; }
+}
+.moment { --tone: var(--lime); min-width: 0; }
+.moment--red { --tone: var(--red); }
+.moment--cyan { --tone: var(--cyan); }
+.moment--gold { --tone: var(--gold); }
+.moment img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border: 4px solid var(--ink); border-radius: 14px; background: var(--ink); box-shadow: 7px 7px 0 var(--tone); }
+.moment h3 { margin: 22px 0 .3em; padding-left: .5em; border-left: 6px solid var(--tone); color: var(--sec-fg); line-height: 1.1; }
+.moment p { margin: 0; font-size: var(--t-small); line-height: 1.45; color: var(--sec-fg); }
+.moments-more { max-width: none; margin: clamp(40px, 6vw, 64px) 0 0; padding-top: 22px; border-top: 3px solid var(--sec-fg); font: 700 1.15rem/1.35 var(--f-cond); text-transform: uppercase; letter-spacing: .03em; }
+@media (prefers-color-scheme: dark) {
+  .moment img { border-color: #050B1A; }
+  .moments-more { border-top-color: var(--navy-hi); }
+}
+
 /* ---------------------------------------------------------------- dark: the paper sections go navy; the screens, the lime band and the buttons stay */
 @media (prefers-color-scheme: dark) {
   .qa { background: var(--navy); border-color: var(--navy-hi); box-shadow: 5px 5px 0 var(--shade); }
@@ -666,5 +711,10 @@ h2 { font-size: var(--t-h2); }
   .rise .play:nth-child(3), .rise .qa:nth-child(3) { transition-delay: .14s; }
   .rise .play:nth-child(4), .rise .qa:nth-child(4) { transition-delay: .21s; }
   .rise .play.up, .rise .crests-art.up, .rise .qa.up { opacity: 1; translate: 0 0; }
+  .rise .path-shot, .rise .moment { opacity: 0; translate: 0 22px; transition: opacity .5s ease, translate .55s cubic-bezier(.2, .8, .2, 1); }
+  .rise .moment:nth-child(even) { transition-delay: .08s; }
+  .rise .path-shot.up, .rise .moment-grid.up .moment { opacity: 1; translate: 0 0; }
+  .moment img { transition: transform .2s ease, box-shadow .2s ease; }
+  .moment:hover img { transform: translateY(-3px); box-shadow: 9px 10px 0 var(--tone); }
 }
 @media print { .trailer .play-btn, .share { display: none !important; } }
