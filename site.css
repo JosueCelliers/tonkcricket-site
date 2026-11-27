@@ -637,7 +637,7 @@ h2 { font-size: var(--t-h2); }
 .ft-brand { grid-column: 1 / -1; }
 .ft-brand .maker { font-family: var(--f-display); font-size: 1.4rem; margin-bottom: .6rem; }
 .ft .foot-links { flex-direction: column; gap: 0; }
-@media (min-width: 900px) { .ft { grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 40px; } .ft-brand { grid-column: auto; } }
+@media (min-width: 900px) { .ft { grid-template-columns: minmax(0, 1.5fr) repeat(4, minmax(0, 1fr)); gap: 40px; } .ft-brand { grid-column: auto; } }
 .share button { border: 3px solid var(--ink); box-shadow: 0 3px 0 #000; }
 
 /* ---------------------------------------------------------------- SITE-UPDATE (22 Nov): the career's road and the big days (home) */
