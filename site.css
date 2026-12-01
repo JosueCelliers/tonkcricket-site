@@ -718,3 +718,11 @@ h2 { font-size: var(--t-h2); }
   .moment:hover img { transform: translateY(-3px); box-shadow: 9px 10px 0 var(--tone); }
 }
 @media print { .trailer .play-btn, .share { display: none !important; } }
+
+/* Launch (3 Dec 2026): the Google Play badge as the hero and news button */
+.badge { display: inline-block; line-height: 0; border-radius: 10px; }
+.badge img { width: 200px; max-width: 100%; height: auto; display: block; }
+.badge:hover { filter: brightness(1.12); }
+.badge:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+.again img { width: 170px; max-width: 100%; height: auto; display: block; }
+.in10 dl.qas { margin-top: 1rem; }
