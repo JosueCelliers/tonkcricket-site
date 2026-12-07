@@ -726,3 +726,10 @@ h2 { font-size: var(--t-h2); }
 .badge:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
 .again img { width: 170px; max-width: 100%; height: auto; display: block; }
 .in10 dl.qas { margin-top: 1rem; }
+
+/* Updates (patch notes): each new thing's title stands out, the bug fixes fold away */
+.updates h3 { font-family: var(--f-cond); font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: 1.15rem; margin: 1.4em 0 .4em; }
+.updates li strong { font-family: var(--f-cond); text-transform: uppercase; letter-spacing: .03em; color: var(--red); }
+.updates .q { margin-top: 1.2rem; border-top: 1px solid var(--rule); }
+.updates .q ul { margin: 0; }
+@media (prefers-color-scheme: dark) { .updates li strong { color: var(--lime); } }
